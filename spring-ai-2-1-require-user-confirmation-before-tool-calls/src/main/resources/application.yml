@@ -1,0 +1,9 @@
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+    tools:
+      limits:
+        max-total-tool-calls: 50
+        max-calls-per-tool:
+          cancelOrder: 2
