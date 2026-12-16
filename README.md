@@ -3,3 +3,4 @@ all tutorial codes example
 - [Spring AI 2.1: Require User Confirmation Before Tool Calls](spring-ai-2-1-require-user-confirmation-before-tool-calls/) (https://lotusteksolution.com/?p=788)
 - [Vite TypeScript vs TypeScript + SWC: How to Choose for React](vite-typescript-vs-typescript-swc-react/) (https://lotusteksolution.com/?p=781)
 - [Java 8 Lambda Expressions: A Practical Guide with Examples](java-8-lambda-expressions-a-comprehensive-guide/) (https://lotusteksolution.com/?p=51)
+- [Use Web Components in React 19: Props, Events and Forms](web-components-react-19-props-events-forms/) (https://lotusteksolution.com/?p=809)
