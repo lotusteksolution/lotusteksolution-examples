@@ -5,3 +5,4 @@ all tutorial codes example
 - [Java 8 Lambda Expressions: A Practical Guide with Examples](java-8-lambda-expressions-a-comprehensive-guide/) (https://lotusteksolution.com/?p=51)
 - [Use Web Components in React 19: Props, Events and Forms](web-components-react-19-props-events-forms/) (https://lotusteksolution.com/?p=809)
 - [Migrate RestTemplate to RestClient in Spring Boot 4.2, Step by Step](migrate-resttemplate-to-restclient-spring-boot-4-2/) (https://lotusteksolution.com/?p=817)
+- [Animate React 19.3 Routes by Direction with addTransitionType](react-19-3-view-transitions-addtransitiontype-routes/) (https://lotusteksolution.com/?p=824)

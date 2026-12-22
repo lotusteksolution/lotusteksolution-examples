@@ -1,0 +1,64 @@
+body {
+  font-family: system-ui, sans-serif;
+  margin: 0 auto;
+  max-width: 640px;
+  padding: 24px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+nav a[aria-current='page'] {
+  font-weight: 700;
+}
+
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 250ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+::view-transition-new(.slide-from-right) {
+  --offset: 100%;
+  animation-name: slide-in;
+}
+
+::view-transition-new(.slide-from-left) {
+  --offset: -100%;
+  animation-name: slide-in;
+}
+
+::view-transition-old(.slide-to-left) {
+  --offset: -100%;
+  animation-name: slide-out;
+}
+
+::view-transition-old(.slide-to-right) {
+  --offset: 100%;
+  animation-name: slide-out;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(var(--offset));
+    opacity: 0;
+  }
+}
+
+@keyframes slide-out {
+  to {
+    transform: translateX(var(--offset));
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation: none !important;
+  }
+}
