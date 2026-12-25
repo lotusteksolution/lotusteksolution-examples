@@ -6,3 +6,4 @@ all tutorial codes example
 - [Use Web Components in React 19: Props, Events and Forms](web-components-react-19-props-events-forms/) (https://lotusteksolution.com/?p=809)
 - [Migrate RestTemplate to RestClient in Spring Boot 4.2, Step by Step](migrate-resttemplate-to-restclient-spring-boot-4-2/) (https://lotusteksolution.com/?p=817)
 - [Animate React 19.3 Routes by Direction with addTransitionType](react-19-3-view-transitions-addtransitiontype-routes/) (https://lotusteksolution.com/?p=824)
+- [Fix Code Broken by JDK 28's Dropped Primitive Patterns](jdk-28-dropped-primitive-patterns-fix-your-code/) (https://lotusteksolution.com/?p=831)
