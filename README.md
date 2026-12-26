@@ -7,3 +7,4 @@ all tutorial codes example
 - [Migrate RestTemplate to RestClient in Spring Boot 4.2, Step by Step](migrate-resttemplate-to-restclient-spring-boot-4-2/) (https://lotusteksolution.com/?p=817)
 - [Animate React 19.3 Routes by Direction with addTransitionType](react-19-3-view-transitions-addtransitiontype-routes/) (https://lotusteksolution.com/?p=824)
 - [Fix Code Broken by JDK 28's Dropped Primitive Patterns](jdk-28-dropped-primitive-patterns-fix-your-code/) (https://lotusteksolution.com/?p=831)
+- [Next.js 16.5: Proxy Is Not Auth, So Lock Your Server Actions](nextjs-16-5-move-auth-out-of-proxy-into-server-actions/) (https://lotusteksolution.com/?p=842)
