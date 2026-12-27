@@ -1,0 +1,36 @@
+name: terraform
+
+on:
+  pull_request:
+    paths: ["infra/**"]
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Check the lock file against main
+        run: |
+          git show origin/main:infra/.terraform.lock.hcl > /tmp/base.lock.hcl
+          mvn -q package -DskipTests
+          java -jar target/lockguard-1.0.0.jar infra/.terraform.lock.hcl /tmp/base.lock.hcl
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.14.0"
+
+      - name: Init without touching the lock file
+        working-directory: infra
+        run: terraform init -lockfile=readonly -input=false
+
+      - name: Plan
+        working-directory: infra
+        run: terraform plan -input=false
