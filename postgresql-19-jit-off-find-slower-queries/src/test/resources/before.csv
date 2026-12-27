@@ -1,0 +1,5 @@
+queryid,query,calls,mean_exec_ms,jit_functions,jit_ms
+-811,"SELECT region, sum(amount), avg(amount) FROM sales WHERE sold_at >= $1 GROUP BY region",120,2400.000,3600,9600.000
+-812,"SELECT * FROM orders WHERE id = $1",90000,0.400,0,0.000
+-813,"SELECT customer_id, count(*) FROM events GROUP BY customer_id",400,150.000,8000,48000.000
+-814,"SELECT o.* FROM orders o JOIN customers c ON c.id = o.customer_id WHERE c.email = $1",5000,2.000,0,0.000
