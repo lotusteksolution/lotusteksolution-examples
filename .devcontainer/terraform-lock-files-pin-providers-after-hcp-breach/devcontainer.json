@@ -1,0 +1,19 @@
+{
+  "name": "terraform-lock-files-pin-providers-after-hcp-breach",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/terraform-lock-files-pin-providers-after-hcp-breach",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
