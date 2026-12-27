@@ -1,0 +1,5 @@
+[
+  { "id": "p-100", "name": "USB-C cable", "priceCents": 1299 },
+  { "id": "p-101", "name": "Laptop stand", "priceCents": 3499 },
+  { "id": "p-102", "name": "Mechanical keyboard", "priceCents": 8999 }
+]

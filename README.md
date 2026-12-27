@@ -11,3 +11,4 @@ all tutorial codes example
 - [OpenCode + OpenRouter: Ditch Claude Code Without Leaking Code](opencode-openrouter-move-off-claude-code-to-open-models/) (https://lotusteksolution.com/?p=864)
 - [Terraform Lock Files: Pin Your Providers Before CI Upgrades Them](terraform-lock-files-pin-providers-after-hcp-breach/) (https://lotusteksolution.com/?p=871)
 - [PostgreSQL 19 Turned JIT Off: Find Your Queries That Got Slower](postgresql-19-jit-off-find-slower-queries/) (https://lotusteksolution.com/?p=878)
+- [Bun 1.5: Compile Your TypeScript API to a 22 ms-Start Binary](bun-1-5-compile-typescript-api-native-binary/) (https://lotusteksolution.com/?p=884)
