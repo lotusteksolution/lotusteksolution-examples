@@ -1,0 +1,27 @@
+spring:
+  profiles:
+    default: openrouter
+  main:
+    web-application-type: none
+
+---
+spring:
+  config:
+    activate:
+      on-profile: openrouter
+openmodel:
+  base-url: https://openrouter.ai/api/v1
+  api-key: ${OPENROUTER_API_KEY:}
+  model: deepseek/deepseek-v4.1-flash
+  routing:
+    zdr: true
+    data-collection: deny
+
+---
+spring:
+  config:
+    activate:
+      on-profile: local
+openmodel:
+  base-url: http://127.0.0.1:8080/v1
+  model: qwen4-35b-a3b

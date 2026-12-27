@@ -8,3 +8,4 @@ all tutorial codes example
 - [Animate React 19.3 Routes by Direction with addTransitionType](react-19-3-view-transitions-addtransitiontype-routes/) (https://lotusteksolution.com/?p=824)
 - [Fix Code Broken by JDK 28's Dropped Primitive Patterns](jdk-28-dropped-primitive-patterns-fix-your-code/) (https://lotusteksolution.com/?p=831)
 - [Next.js 16.5: Proxy Is Not Auth, So Lock Your Server Actions](nextjs-16-5-move-auth-out-of-proxy-into-server-actions/) (https://lotusteksolution.com/?p=842)
+- [OpenCode + OpenRouter: Ditch Claude Code Without Leaking Code](opencode-openrouter-move-off-claude-code-to-open-models/) (https://lotusteksolution.com/?p=864)
