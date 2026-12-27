@@ -1,0 +1,6 @@
+{
+  "name": "nextjs-16-5-move-auth-out-of-proxy-into-server-actions",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/nextjs-16-5-move-auth-out-of-proxy-into-server-actions",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}

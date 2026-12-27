@@ -1,0 +1,6 @@
+{
+  "name": "typescript-7-1-content-mappers-type-check-vue-mdx",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/typescript-7-1-content-mappers-type-check-vue-mdx",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
