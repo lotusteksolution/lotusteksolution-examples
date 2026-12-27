@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "es2026",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "strict": true,
+    "allowJs": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "allowImportingTsExtensions": true,
+    "types": ["vite/client"]
+  },
+  "include": ["src"],
+  "contentMappers": [
+    { "package": "@mdx-js/content-mapper", "options": { "checkMdx": true } },
+    { "package": "@vue/content-mapper", "options": { "target": 3.5 } }
+  ]
+}

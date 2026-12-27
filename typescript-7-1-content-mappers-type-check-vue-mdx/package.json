@@ -1,0 +1,32 @@
+{
+  "name": "ts71-content-mappers-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "typecheck": "tsc -p tsconfig.json --runExternalCode",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vue": "3.5.48"
+  },
+  "devDependencies": {
+    "@mdx-js/content-mapper": "0.2.0",
+    "@mdx-js/rollup": "3.1.1",
+    "@testing-library/react": "^16.3.0",
+    "@types/mdx": "^2.0.13",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "@vue/content-mapper": "4.0.0-alpha.20",
+    "jsdom": "^26.1.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
