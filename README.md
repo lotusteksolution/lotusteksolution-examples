@@ -22,3 +22,4 @@ all tutorial codes example
 - [Circuit Breakers in Spring Boot: Stop One Slow API Killing Yours](circuit-breakers-spring-boot-resilience4j/) (https://lotusteksolution.com/?p=130)
 - [Spring Boot 4 Native Builds and Modules: Fail in Tests, Not Prod](spring-boot-4-0-embracing-modularity-and-native-builds/) (https://lotusteksolution.com/?p=412)
 - [Spring Boot Testing Annotations: Load 80 Beans, Not 228](spring-boot-testing-annotations-explained/) (https://lotusteksolution.com/?p=618)
+- [Spring WebClient vs RestTemplate: Don't Migrate to the Wrong One](spring-webclient-vs-resttemplate/) (https://lotusteksolution.com/?p=75)

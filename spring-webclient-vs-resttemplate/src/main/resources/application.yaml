@@ -1,0 +1,8 @@
+shop:
+  api-url: http://localhost:9090
+
+spring:
+  http:
+    clients:
+      connect-timeout: 1s
+      read-timeout: 2s
