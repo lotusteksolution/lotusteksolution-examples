@@ -1,0 +1,6 @@
+{
+  "name": "how-to-use-cachesignal-in-react-19-complete-guide-to-server",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/how-to-use-cachesignal-in-react-19-complete-guide-to-server",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
