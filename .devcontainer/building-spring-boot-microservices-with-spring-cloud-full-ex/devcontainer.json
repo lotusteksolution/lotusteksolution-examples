@@ -1,0 +1,19 @@
+{
+  "name": "building-spring-boot-microservices-with-spring-cloud-full-ex",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/building-spring-boot-microservices-with-spring-cloud-full-ex",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

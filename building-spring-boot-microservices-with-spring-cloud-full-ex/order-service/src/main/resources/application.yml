@@ -1,0 +1,14 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: order-service
+  config:
+    import: "configserver:${CONFIG_URL:http://localhost:8888}"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,circuitbreakers

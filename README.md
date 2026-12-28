@@ -23,3 +23,4 @@ all tutorial codes example
 - [Spring Boot 4 Native Builds and Modules: Fail in Tests, Not Prod](spring-boot-4-0-embracing-modularity-and-native-builds/) (https://lotusteksolution.com/?p=412)
 - [Spring Boot Testing Annotations: Load 80 Beans, Not 228](spring-boot-testing-annotations-explained/) (https://lotusteksolution.com/?p=618)
 - [Spring WebClient vs RestTemplate: Don't Migrate to the Wrong One](spring-webclient-vs-resttemplate/) (https://lotusteksolution.com/?p=75)
+- [Spring Boot Microservices with Spring Cloud That Survive a Crash](building-spring-boot-microservices-with-spring-cloud-full-ex/) (https://lotusteksolution.com/?p=297)
