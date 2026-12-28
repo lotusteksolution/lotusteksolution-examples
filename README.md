@@ -17,3 +17,4 @@ all tutorial codes example
 - [React useActionState Hook: Stop Losing Form Input on Errors](how-to-use-reacts-useactionstate-hook/) (https://lotusteksolution.com/?p=163)
 - [React 19 Activity Component: Stop Losing Your Form State](react-19-activity-component-keep-form-state/) (https://lotusteksolution.com/?p=649)
 - [React 19 cacheSignal: Stop Fetching for Visitors Who Left](how-to-use-cachesignal-in-react-19-complete-guide-to-server/) (https://lotusteksolution.com/?p=683)
+- [React 19 useEffectEvent: Stop Your Effects Saving Stale State](how-to-use-the-useeffectevent-hook-in-react-19-a-complete-te/) (https://lotusteksolution.com/?p=653)
