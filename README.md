@@ -24,3 +24,4 @@ all tutorial codes example
 - [Spring Boot Testing Annotations: Load 80 Beans, Not 228](spring-boot-testing-annotations-explained/) (https://lotusteksolution.com/?p=618)
 - [Spring WebClient vs RestTemplate: Don't Migrate to the Wrong One](spring-webclient-vs-resttemplate/) (https://lotusteksolution.com/?p=75)
 - [Spring Boot Microservices with Spring Cloud That Survive a Crash](building-spring-boot-microservices-with-spring-cloud-full-ex/) (https://lotusteksolution.com/?p=297)
+- [ReactJS + Tailwind CSS Tutorial: Skip the Setup That Now Fails](reactjs-tailwind-css-tutorial/) (https://lotusteksolution.com/?p=247)
