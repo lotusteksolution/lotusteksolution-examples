@@ -18,3 +18,4 @@ all tutorial codes example
 - [React 19 Activity Component: Stop Losing Your Form State](react-19-activity-component-keep-form-state/) (https://lotusteksolution.com/?p=649)
 - [React 19 cacheSignal: Stop Fetching for Visitors Who Left](how-to-use-cachesignal-in-react-19-complete-guide-to-server/) (https://lotusteksolution.com/?p=683)
 - [React 19 useEffectEvent: Stop Your Effects Saving Stale State](how-to-use-the-useeffectevent-hook-in-react-19-a-complete-te/) (https://lotusteksolution.com/?p=653)
+- [Java 25 New Features: 6 You Can Ship Without Preview Flags](java-25-new-features-ship-without-preview-flags/) (https://lotusteksolution.com/?p=687)

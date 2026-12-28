@@ -1,0 +1,19 @@
+{
+  "name": "java-25-new-features-ship-without-preview-flags",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/java-25-new-features-ship-without-preview-flags",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
