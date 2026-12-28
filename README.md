@@ -20,3 +20,4 @@ all tutorial codes example
 - [React 19 useEffectEvent: Stop Your Effects Saving Stale State](how-to-use-the-useeffectevent-hook-in-react-19-a-complete-te/) (https://lotusteksolution.com/?p=653)
 - [Java 25 New Features: 6 You Can Ship Without Preview Flags](java-25-new-features-ship-without-preview-flags/) (https://lotusteksolution.com/?p=687)
 - [Circuit Breakers in Spring Boot: Stop One Slow API Killing Yours](circuit-breakers-spring-boot-resilience4j/) (https://lotusteksolution.com/?p=130)
+- [Spring Boot 4 Native Builds and Modules: Fail in Tests, Not Prod](spring-boot-4-0-embracing-modularity-and-native-builds/) (https://lotusteksolution.com/?p=412)
