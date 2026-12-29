@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: swagger-demo
+  mvc:
+    problemdetails:
+      enabled: true
+
+springdoc:
+  default-produces-media-type: application/json
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

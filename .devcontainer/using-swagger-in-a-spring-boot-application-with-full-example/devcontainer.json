@@ -1,0 +1,19 @@
+{
+  "name": "using-swagger-in-a-spring-boot-application-with-full-example",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/using-swagger-in-a-spring-boot-application-with-full-example",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
