@@ -1,0 +1,24 @@
+{
+  "name": "vue-vapor-one-component",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check:vapor": "node scripts/check-vapor.mjs",
+    "bench": "vite build && node scripts/bench.mjs",
+    "size": "node scripts/size.mjs"
+  },
+  "dependencies": {
+    "vue": "3.6.0-rc.21"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.2",
+    "happy-dom": "21.0.4",
+    "playwright-core": "1.66.1",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}
