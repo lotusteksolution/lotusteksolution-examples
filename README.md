@@ -25,3 +25,4 @@ all tutorial codes example
 - [Spring WebClient vs RestTemplate: Don't Migrate to the Wrong One](spring-webclient-vs-resttemplate/) (https://lotusteksolution.com/?p=75)
 - [Spring Boot Microservices with Spring Cloud That Survive a Crash](building-spring-boot-microservices-with-spring-cloud-full-ex/) (https://lotusteksolution.com/?p=297)
 - [ReactJS + Tailwind CSS Tutorial: Skip the Setup That Now Fails](reactjs-tailwind-css-tutorial/) (https://lotusteksolution.com/?p=247)
+- [Spring Boot @Retryable: Retry Failed Calls Without spring-retry](spring-boot-retryable-tutorial-automatic-retry-made-easy-wit/) (https://lotusteksolution.com/?p=284)
