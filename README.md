@@ -31,3 +31,4 @@ all tutorial codes example
 - [MySQL 8.0 to 8.4 Upgrade: Fix the Config That Locks Out Root](mysql-8-0-to-8-4-upgrade-fix-logins-and-config/) (https://lotusteksolution.com/?p=1019)
 - [React useMemo Hook: Why Your Search Box Still Lags](react-usememo-hook-why-your-search-box-still-lags/) (https://lotusteksolution.com/?p=736)
 - [Spring Boot DevTools: Hot Reload That Restarts in 0.2 Seconds](spring-boot-devtools-and-hot-reload-boost-development-effici/) (https://lotusteksolution.com/?p=305)
+- [Spring Boot Core Annotations: 4 Traps That Break Your Beans](mastering-spring-boot-core-annotations-a-complete-guide-with/) (https://lotusteksolution.com/?p=457)
