@@ -1,0 +1,3 @@
+jwt:
+  # Base64 of a throwaway 32+ byte string, only for tests
+  secret: dGhpcy1pcy1hLXRlc3Qta2V5LW5ldmVyLXVzZS1pdC1pbi1wcm9k

@@ -1,0 +1,8 @@
+jwt:
+  secret: ${JWT_SECRET}
+  issuer: https://api.example.com
+  expires-in: 15m
+
+spring:
+  jpa:
+    open-in-view: false

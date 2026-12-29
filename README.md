@@ -27,3 +27,4 @@ all tutorial codes example
 - [ReactJS + Tailwind CSS Tutorial: Skip the Setup That Now Fails](reactjs-tailwind-css-tutorial/) (https://lotusteksolution.com/?p=247)
 - [Spring Boot @Retryable: Retry Failed Calls Without spring-retry](spring-boot-retryable-tutorial-automatic-retry-made-easy-wit/) (https://lotusteksolution.com/?p=284)
 - [Swagger in Spring Boot: Live API Docs That Stay Out of Prod](using-swagger-in-a-spring-boot-application-with-full-example/) (https://lotusteksolution.com/?p=264)
+- [JWT Authentication in Spring Boot: Delete Your Custom Filter](implementing-jwt-authentication-in-spring-boot-security-full/) (https://lotusteksolution.com/?p=291)
