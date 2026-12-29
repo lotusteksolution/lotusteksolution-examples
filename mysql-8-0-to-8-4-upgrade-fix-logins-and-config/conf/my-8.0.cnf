@@ -1,0 +1,6 @@
+[mysqld]
+default_authentication_plugin=mysql_native_password
+expire_logs_days=7
+master_info_repository=TABLE
+relay_log_info_repository=TABLE
+max_connections=200

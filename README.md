@@ -28,3 +28,4 @@ all tutorial codes example
 - [Spring Boot @Retryable: Retry Failed Calls Without spring-retry](spring-boot-retryable-tutorial-automatic-retry-made-easy-wit/) (https://lotusteksolution.com/?p=284)
 - [Swagger in Spring Boot: Live API Docs That Stay Out of Prod](using-swagger-in-a-spring-boot-application-with-full-example/) (https://lotusteksolution.com/?p=264)
 - [JWT Authentication in Spring Boot: Delete Your Custom Filter](implementing-jwt-authentication-in-spring-boot-security-full/) (https://lotusteksolution.com/?p=291)
+- [MySQL 8.0 to 8.4 Upgrade: Fix the Config That Locks Out Root](mysql-8-0-to-8-4-upgrade-fix-logins-and-config/) (https://lotusteksolution.com/?p=1019)

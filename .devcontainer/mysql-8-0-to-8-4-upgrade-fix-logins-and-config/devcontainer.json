@@ -1,0 +1,19 @@
+{
+  "name": "mysql-8-0-to-8-4-upgrade-fix-logins-and-config",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/mysql-8-0-to-8-4-upgrade-fix-logins-and-config",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
