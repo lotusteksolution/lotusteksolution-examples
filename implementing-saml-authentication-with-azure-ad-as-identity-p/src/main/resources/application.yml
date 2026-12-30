@@ -1,0 +1,21 @@
+spring:
+  security:
+    saml2:
+      relyingparty:
+        registration:
+          entra:
+            entity-id: ${SAML_ENTITY_ID:urn:lotustek:portal}
+            assertingparty:
+              metadata-uri: ${ENTRA_METADATA_URI}
+
+server:
+  forward-headers-strategy: native
+  servlet:
+    session:
+      cookie:
+        same-site: none
+        secure: true
+
+portal:
+  group-roles:
+    "3f1c2a9e-5b7d-4c1e-9a52-0d6f8e4b7a10": ADMIN

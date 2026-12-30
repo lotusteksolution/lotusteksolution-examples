@@ -41,3 +41,4 @@ all tutorial codes example
 - [Send Email with AWS SES in Spring Boot Without Sending It Twice](sending-emails-with-aws-ses-using-java-and-spring-boot-a-com/) (https://lotusteksolution.com/?p=309)
 - [Serverless Java with Spring Boot: Stop Losing SQS Messages](building-cloud-native-and-serverless-applications-with-java/) (https://lotusteksolution.com/?p=443)
 - [Spring Boot RestTemplate TLS: Fix PKIX Errors Without keytool](spring-boot-one-way-tls-resttemplate-pkix-fix/) (https://lotusteksolution.com/?p=531)
+- [SAML with Azure AD, Spring Security and React: Fix CORS and 403s](implementing-saml-authentication-with-azure-ad-as-identity-p/) (https://lotusteksolution.com/?p=730)
