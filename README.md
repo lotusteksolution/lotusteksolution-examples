@@ -43,3 +43,4 @@ all tutorial codes example
 - [Spring Boot RestTemplate TLS: Fix PKIX Errors Without keytool](spring-boot-one-way-tls-resttemplate-pkix-fix/) (https://lotusteksolution.com/?p=531)
 - [SAML with Azure AD, Spring Security and React: Fix CORS and 403s](implementing-saml-authentication-with-azure-ad-as-identity-p/) (https://lotusteksolution.com/?p=730)
 - [Spring Boot SAML Authentication with React: Test It Without Okta](spring-boot-saml-authentication-react-test-without-okta/) (https://lotusteksolution.com/?p=726)
+- [Spring Boot @Profile, @PropertySource: Why Prod Sends No Email](spring-boot-profile-propertysource-conditional-why-prod-send/) (https://lotusteksolution.com/?p=528)
