@@ -37,3 +37,4 @@ all tutorial codes example
 - [Build a Sales Dashboard with React 19, TypeScript and TanStack Query (course)](react-19-typescript-tanstack-query-sales-dashboard/) (https://lotusteksolution.com/?post_type=lp_course&p=1061)
 - [ReactJS Redux Toolkit State Management: Re-render 1 Card, Not 6](how-to-use-reactjs-with-redux-toolkit-for-state-management/) (https://lotusteksolution.com/?p=84)
 - [React 19 use API Examples: Stop the Endless Fetch Loop](understanding-the-use-api-in-react-19-with-examples/) (https://lotusteksolution.com/?p=169)
+- [Cloud-Native Java with GraalVM and Quarkus: Fix 3 Native Traps](cloud-native-java-with-graalvm-and-quarkus/) (https://lotusteksolution.com/?p=431)
