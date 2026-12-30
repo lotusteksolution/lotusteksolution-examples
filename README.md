@@ -51,3 +51,4 @@ all tutorial codes example
 - [Spring JPA @Modifying and @Transactional: Stop Stale Reads](using-modifying-and-transactional-in-spring-jpa/) (https://lotusteksolution.com/?p=179)
 - [Java 21 Unnamed Patterns and Variables: Fix the _ Error](how-to-use-unnamed-patterns-and-variables-in-java-21-a-pract/) (https://lotusteksolution.com/?p=716)
 - [Spring Boot Dependency Injection: Stereotypes That Cause 500s](spring-boot-dependency-injection-and-stereotypes-explained-w/) (https://lotusteksolution.com/?p=462)
+- [How to Use @Autowired in Spring: Stop the 4 Null Bugs](how-to-use-autowired-in-spring-framework/) (https://lotusteksolution.com/?p=240)
