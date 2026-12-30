@@ -1,0 +1,14 @@
+body {
+  min-height: 100vh;
+  background: var(--bs-tertiary-bg);
+}
+
+.card {
+  border-color: var(--bs-border-color-translucent);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+}
+
+.stat-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+}

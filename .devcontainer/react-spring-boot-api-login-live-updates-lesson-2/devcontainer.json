@@ -1,0 +1,6 @@
+{
+  "name": "react-spring-boot-api-login-live-updates-lesson-2",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/react-spring-boot-api-login-live-updates-lesson-2",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}

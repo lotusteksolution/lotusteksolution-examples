@@ -44,3 +44,4 @@ all tutorial codes example
 - [SAML with Azure AD, Spring Security and React: Fix CORS and 403s](implementing-saml-authentication-with-azure-ad-as-identity-p/) (https://lotusteksolution.com/?p=730)
 - [Spring Boot SAML Authentication with React: Test It Without Okta](spring-boot-saml-authentication-react-test-without-okta/) (https://lotusteksolution.com/?p=726)
 - [Spring Boot @Profile, @PropertySource: Why Prod Sends No Email](spring-boot-profile-propertysource-conditional-why-prod-send/) (https://lotusteksolution.com/?p=528)
+- [Connect Your React Dashboard to a Real Spring Boot API with Login and Live Updates (course)](react-spring-boot-api-login-live-updates/) (https://lotusteksolution.com/?post_type=lp_course&p=1191)

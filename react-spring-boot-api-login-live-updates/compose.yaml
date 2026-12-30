@@ -1,0 +1,35 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: sales
+      POSTGRES_USER: sales
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Create a .env file first}
+    volumes:
+      - sales-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h localhost -U sales -d sales"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: ./api
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/sales
+      SPRING_DATASOURCE_USERNAME: sales
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD}
+      DASHBOARD_PASSWORD: ${DASHBOARD_PASSWORD:?Create a .env file first}
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build: .
+    ports:
+      - "8000:80"
+    depends_on:
+      - api
+
+volumes:
+  sales-data:
