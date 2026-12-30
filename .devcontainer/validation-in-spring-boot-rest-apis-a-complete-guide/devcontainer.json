@@ -1,0 +1,19 @@
+{
+  "name": "validation-in-spring-boot-rest-apis-a-complete-guide",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/validation-in-spring-boot-rest-apis-a-complete-guide",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

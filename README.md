@@ -52,3 +52,4 @@ all tutorial codes example
 - [Java 21 Unnamed Patterns and Variables: Fix the _ Error](how-to-use-unnamed-patterns-and-variables-in-java-21-a-pract/) (https://lotusteksolution.com/?p=716)
 - [Spring Boot Dependency Injection: Stereotypes That Cause 500s](spring-boot-dependency-injection-and-stereotypes-explained-w/) (https://lotusteksolution.com/?p=462)
 - [How to Use @Autowired in Spring: Stop the 4 Null Bugs](how-to-use-autowired-in-spring-framework/) (https://lotusteksolution.com/?p=240)
+- [Spring Boot REST API Validation: 5 Bad Inputs @Valid Lets In](validation-in-spring-boot-rest-apis-a-complete-guide/) (https://lotusteksolution.com/?p=317)
