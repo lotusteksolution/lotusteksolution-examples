@@ -1,0 +1,8 @@
+[
+  { "id": "keyboard", "name": "Mechanical keyboard", "priceCents": 8900 },
+  { "id": "mouse", "name": "Wireless mouse", "priceCents": 3500 },
+  { "id": "monitor", "name": "27-inch monitor", "priceCents": 24900 },
+  { "id": "headset", "name": "USB headset", "priceCents": 5900 },
+  { "id": "webcam", "name": "HD webcam", "priceCents": 4500 },
+  { "id": "lamp", "name": "Desk lamp", "priceCents": 2900 }
+]
