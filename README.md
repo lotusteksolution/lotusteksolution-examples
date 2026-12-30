@@ -47,3 +47,4 @@ all tutorial codes example
 - [Connect Your React Dashboard to a Real Spring Boot API with Login and Live Updates (course)](react-spring-boot-api-login-live-updates/) (https://lotusteksolution.com/?post_type=lp_course&p=1191)
 - [Spring Boot Exception Handling Best Practices: Stop Fake 500s](spring-boot-exception-handling-best-practices-with-real-worl/) (https://lotusteksolution.com/?p=279)
 - [Java 21 Structured Concurrency: Fix the Incubator Import Error](java-21-structured-concurrency-fix-incubator-import-error/) (https://lotusteksolution.com/?p=712)
+- [Java 17 Switch Pattern Matching: Skip the Preview Flag Trap](java-17-switch-statement-pattern-matching-and-expression-sup/) (https://lotusteksolution.com/?p=275)

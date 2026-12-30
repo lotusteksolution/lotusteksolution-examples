@@ -1,0 +1,19 @@
+{
+  "name": "java-17-switch-statement-pattern-matching-and-expression-sup",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/java-17-switch-statement-pattern-matching-and-expression-sup",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
