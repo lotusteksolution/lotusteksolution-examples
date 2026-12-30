@@ -40,3 +40,4 @@ all tutorial codes example
 - [Cloud-Native Java with GraalVM and Quarkus: Fix 3 Native Traps](cloud-native-java-with-graalvm-and-quarkus/) (https://lotusteksolution.com/?p=431)
 - [Send Email with AWS SES in Spring Boot Without Sending It Twice](sending-emails-with-aws-ses-using-java-and-spring-boot-a-com/) (https://lotusteksolution.com/?p=309)
 - [Serverless Java with Spring Boot: Stop Losing SQS Messages](building-cloud-native-and-serverless-applications-with-java/) (https://lotusteksolution.com/?p=443)
+- [Spring Boot RestTemplate TLS: Fix PKIX Errors Without keytool](spring-boot-one-way-tls-resttemplate-pkix-fix/) (https://lotusteksolution.com/?p=531)

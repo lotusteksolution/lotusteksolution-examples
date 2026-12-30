@@ -1,0 +1,10 @@
+partner:
+  base-url: https://secure-api.example.com
+
+spring:
+  ssl:
+    bundle:
+      pem:
+        partner:
+          truststore:
+            certificate: "file:certs/partner-ca.pem"
