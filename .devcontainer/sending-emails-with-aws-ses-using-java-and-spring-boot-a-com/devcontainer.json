@@ -1,0 +1,19 @@
+{
+  "name": "sending-emails-with-aws-ses-using-java-and-spring-boot-a-com",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/sending-emails-with-aws-ses-using-java-and-spring-boot-a-com",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

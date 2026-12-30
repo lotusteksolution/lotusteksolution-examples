@@ -38,3 +38,4 @@ all tutorial codes example
 - [ReactJS Redux Toolkit State Management: Re-render 1 Card, Not 6](how-to-use-reactjs-with-redux-toolkit-for-state-management/) (https://lotusteksolution.com/?p=84)
 - [React 19 use API Examples: Stop the Endless Fetch Loop](understanding-the-use-api-in-react-19-with-examples/) (https://lotusteksolution.com/?p=169)
 - [Cloud-Native Java with GraalVM and Quarkus: Fix 3 Native Traps](cloud-native-java-with-graalvm-and-quarkus/) (https://lotusteksolution.com/?p=431)
+- [Send Email with AWS SES in Spring Boot Without Sending It Twice](sending-emails-with-aws-ses-using-java-and-spring-boot-a-com/) (https://lotusteksolution.com/?p=309)

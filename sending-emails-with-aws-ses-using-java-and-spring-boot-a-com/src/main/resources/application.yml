@@ -1,0 +1,5 @@
+app:
+  ses:
+    region: us-east-1
+    sender: ${SES_SENDER:verified.sender@example.com}
+    attempt-timeout: 10s
