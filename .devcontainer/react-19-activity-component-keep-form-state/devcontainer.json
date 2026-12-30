@@ -1,0 +1,6 @@
+{
+  "name": "react-19-activity-component-keep-form-state",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/react-19-activity-component-keep-form-state",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
