@@ -53,3 +53,4 @@ all tutorial codes example
 - [Spring Boot Dependency Injection: Stereotypes That Cause 500s](spring-boot-dependency-injection-and-stereotypes-explained-w/) (https://lotusteksolution.com/?p=462)
 - [How to Use @Autowired in Spring: Stop the 4 Null Bugs](how-to-use-autowired-in-spring-framework/) (https://lotusteksolution.com/?p=240)
 - [Spring Boot REST API Validation: 5 Bad Inputs @Valid Lets In](validation-in-spring-boot-rest-apis-a-complete-guide/) (https://lotusteksolution.com/?p=317)
+- [Spring Boot REST Annotations: Stop Sending 200 for Missing Data](spring-boot-rest-annotations-stop-sending-200-for-missing-da/) (https://lotusteksolution.com/?p=500)
