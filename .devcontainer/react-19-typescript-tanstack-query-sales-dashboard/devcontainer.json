@@ -1,0 +1,6 @@
+{
+  "name": "react-19-typescript-tanstack-query-sales-dashboard",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/react-19-typescript-tanstack-query-sales-dashboard",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
