@@ -1,0 +1,19 @@
+{
+  "name": "how-to-use-unnamed-patterns-and-variables-in-java-21-a-pract",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/how-to-use-unnamed-patterns-and-variables-in-java-21-a-pract",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

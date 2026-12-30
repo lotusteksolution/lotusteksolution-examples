@@ -49,3 +49,4 @@ all tutorial codes example
 - [Java 21 Structured Concurrency: Fix the Incubator Import Error](java-21-structured-concurrency-fix-incubator-import-error/) (https://lotusteksolution.com/?p=712)
 - [Java 17 Switch Pattern Matching: Skip the Preview Flag Trap](java-17-switch-statement-pattern-matching-and-expression-sup/) (https://lotusteksolution.com/?p=275)
 - [Spring JPA @Modifying and @Transactional: Stop Stale Reads](using-modifying-and-transactional-in-spring-jpa/) (https://lotusteksolution.com/?p=179)
+- [Java 21 Unnamed Patterns and Variables: Fix the _ Error](how-to-use-unnamed-patterns-and-variables-in-java-21-a-pract/) (https://lotusteksolution.com/?p=716)
