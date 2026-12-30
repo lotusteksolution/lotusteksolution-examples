@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: saml-react
+  security:
+    saml2:
+      relyingparty:
+        registration:
+          company: # the registrationId, part of every SAML URL
+            assertingparty:
+              metadata-uri: ${SAML_IDP_METADATA_URI}
+
+server:
+  # behind an HTTPS proxy: build SAML URLs from X-Forwarded-*
+  forward-headers-strategy: framework
+  servlet:
+    session:
+      cookie:
+        same-site: none # the IdP's cross-site POST must carry the session
+        secure: true
+        http-only: true
