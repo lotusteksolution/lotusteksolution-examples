@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library xmlns="https://example.com/library"
+         xmlns:m="https://example.com/meta">
+    <book id="101" m:language="en">
+        <title>Effective Java</title>
+    </book>
+    <book id="102" m:language="de">
+        <title>Clean Code</title>
+    </book>
+</library>

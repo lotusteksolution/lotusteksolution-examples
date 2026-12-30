@@ -1,0 +1,19 @@
+{
+  "name": "extracting-complex-xml-elements-and-attributes-using-xpath-i",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/extracting-complex-xml-elements-and-attributes-using-xpath-i",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

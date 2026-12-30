@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book id="101" genre="java">
+        <title>Effective Java</title>
+        <author>
+            <firstName>Joshua</firstName>
+            <lastName>Bloch</lastName>
+        </author>
+        <published year="2018" publisher="Addison-Wesley"/>
+    </book>
+    <book id="102" genre="programming">
+        <title>Clean Code</title>
+        <author>
+            <firstName>Robert</firstName>
+            <lastName>Martin</lastName>
+        </author>
+        <published year="2008" publisher="Prentice Hall"/>
+    </book>
+    <book id="103" genre="">
+        <title>The Pragmatic Programmer</title>
+        <author>
+            <firstName>Andrew</firstName>
+            <lastName>Hunt</lastName>
+        </author>
+        <author>
+            <firstName>David</firstName>
+            <lastName>Thomas</lastName>
+        </author>
+        <published year="2019"/>
+    </book>
+</library>
