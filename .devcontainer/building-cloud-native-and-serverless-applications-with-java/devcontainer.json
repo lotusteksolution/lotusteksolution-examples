@@ -1,0 +1,19 @@
+{
+  "name": "building-cloud-native-and-serverless-applications-with-java",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/building-cloud-native-and-serverless-applications-with-java",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

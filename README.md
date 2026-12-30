@@ -39,3 +39,4 @@ all tutorial codes example
 - [React 19 use API Examples: Stop the Endless Fetch Loop](understanding-the-use-api-in-react-19-with-examples/) (https://lotusteksolution.com/?p=169)
 - [Cloud-Native Java with GraalVM and Quarkus: Fix 3 Native Traps](cloud-native-java-with-graalvm-and-quarkus/) (https://lotusteksolution.com/?p=431)
 - [Send Email with AWS SES in Spring Boot Without Sending It Twice](sending-emails-with-aws-ses-using-java-and-spring-boot-a-com/) (https://lotusteksolution.com/?p=309)
+- [Serverless Java with Spring Boot: Stop Losing SQS Messages](building-cloud-native-and-serverless-applications-with-java/) (https://lotusteksolution.com/?p=443)

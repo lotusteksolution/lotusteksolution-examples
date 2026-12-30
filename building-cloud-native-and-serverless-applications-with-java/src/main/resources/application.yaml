@@ -1,0 +1,15 @@
+spring:
+  main:
+    banner-mode: "off"
+    web-application-type: none
+  cloud:
+    function:
+      definition: processOrders
+
+orders:
+  store: dynamodb
+  table: ${ORDERS_TABLE:orders}
+
+logging:
+  level:
+    org.springframework.cloud.function.adapter.aws: warn
