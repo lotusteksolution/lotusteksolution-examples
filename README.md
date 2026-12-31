@@ -56,3 +56,4 @@ all tutorial codes example
 - [Spring Boot REST Annotations: Stop Sending 200 for Missing Data](spring-boot-rest-annotations-stop-sending-200-for-missing-da/) (https://lotusteksolution.com/?p=500)
 - [Spring @Bean and @Autowired: Stop Injecting the Wrong Bean](understanding-bean-and-autowired-annotations-in-spring-frame/) (https://lotusteksolution.com/?p=203)
 - [XPath in Java: Extract XML Elements and Attributes, Not Blanks](extracting-complex-xml-elements-and-attributes-using-xpath-i/) (https://lotusteksolution.com/?p=272)
+- [Spring Boot REST API with PostgreSQL: Stop the Hidden 500s](building-a-rest-api-with-java-spring-boot-and-postgresql/) (https://lotusteksolution.com/?p=258)

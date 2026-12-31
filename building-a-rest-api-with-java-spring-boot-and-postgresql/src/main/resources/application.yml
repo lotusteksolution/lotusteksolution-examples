@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: book-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/bookdb}
+    username: ${DB_USER:bookapp}
+    password: ${DB_PASSWORD:local-only}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  data:
+    web:
+      pageable:
+        max-page-size: 100

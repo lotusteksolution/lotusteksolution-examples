@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:19
+    environment:
+      POSTGRES_DB: bookdb
+      POSTGRES_USER: bookapp
+      POSTGRES_PASSWORD: local-only
+    ports:
+      - "5432:5432"
+    volumes:
+      - bookdata:/var/lib/postgresql
+
+volumes:
+  bookdata:
