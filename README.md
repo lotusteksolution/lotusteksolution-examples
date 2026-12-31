@@ -60,3 +60,4 @@ all tutorial codes example
 - [AWS Lambda SQS Java: Stop 1 Bad Message Killing 9 Good Ones](event-driven-architecture-with-aws-lambda-amazon-sqs-java/) (https://lotusteksolution.com/?p=234)
 - [Spring Boot Actuator Endpoints: Monitor Without Leaking Secrets](spring-boot-actuator-detailed-guide-with-full-examples/) (https://lotusteksolution.com/?p=261)
 - [Spring Boot @Primary and @Qualifier: Why Yours Gets Ignored](using-primary-and-qualifier-in-spring-boot-with-full-example/) (https://lotusteksolution.com/?p=172)
+- [Spring Boot Validation & Security: Fix 400s That Should Be 403](spring-boot-validation-security-complete-guide/) (https://lotusteksolution.com/?p=604)
