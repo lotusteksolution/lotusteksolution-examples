@@ -71,3 +71,4 @@ all tutorial codes example
 - [Spring Data JPA Pagination and Sorting: Stop Repeating Rows](pagination-and-sorting-with-spring-data-jpa-complete-guide-w/) (https://lotusteksolution.com/?p=302)
 - [Java 25 Records and Sealed Classes: Stop Leaking Card Numbers](java-25-records-sealed-classes-stop-leaking-card-numbers/) (https://lotusteksolution.com/?p=693)
 - [React Context API: Stop Prop Drilling Without Wasted Re-renders](react-context-api-stop-prop-drilling-without-rerenders/) (https://lotusteksolution.com/?p=733)
+- [Spring Bean Scopes: Stop Billing Bob for Ann's Keyboard](how-to-use-bean-scopes-in-spring-framework/) (https://lotusteksolution.com/?p=221)
