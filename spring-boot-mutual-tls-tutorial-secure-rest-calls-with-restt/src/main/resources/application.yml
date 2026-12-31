@@ -1,0 +1,14 @@
+external:
+  secure-api-url: https://localhost:8443/secure-endpoint
+
+spring:
+  ssl:
+    bundle:
+      pem:
+        partner:
+          reload-on-update: true
+          keystore:
+            certificate: "file:certs/client.crt"
+            private-key: "file:certs/client.key"
+          truststore:
+            certificate: "file:certs/ca.crt"

@@ -1,0 +1,19 @@
+{
+  "name": "spring-boot-mutual-tls-tutorial-secure-rest-calls-with-restt",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/spring-boot-mutual-tls-tutorial-secure-rest-calls-with-restt",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

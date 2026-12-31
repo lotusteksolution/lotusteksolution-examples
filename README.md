@@ -77,3 +77,4 @@ all tutorial codes example
 - [Spring Boot Secrets Manager & Parameter Store: Survive Rotation](how-to-use-aws-ssm-parameter-store-and-aws-secrets-manager-f/) (https://lotusteksolution.com/?p=327)
 - [Testing Spring Boot with JUnit and Mockito: Stop Fake Passes](comprehensive-guide-to-testing-spring-boot-applications-with/) (https://lotusteksolution.com/?p=288)
 - [React 19 use client vs use server: Stop 3 Silent Data Leaks](react-19-use-client-vs-use-server/) (https://lotusteksolution.com/?p=166)
+- [Spring Boot Mutual TLS with RestTemplate: Fix bad_certificate](spring-boot-mutual-tls-tutorial-secure-rest-calls-with-restt/) (https://lotusteksolution.com/?p=534)
