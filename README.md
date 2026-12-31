@@ -70,3 +70,4 @@ all tutorial codes example
 - [Java 21 Pattern Matching for Switch: 3 Crashes javac Misses](java-21-pattern-matching-for-switch-real-world-guide-with-pr/) (https://lotusteksolution.com/?p=697)
 - [Spring Data JPA Pagination and Sorting: Stop Repeating Rows](pagination-and-sorting-with-spring-data-jpa-complete-guide-w/) (https://lotusteksolution.com/?p=302)
 - [Java 25 Records and Sealed Classes: Stop Leaking Card Numbers](java-25-records-sealed-classes-stop-leaking-card-numbers/) (https://lotusteksolution.com/?p=693)
+- [React Context API: Stop Prop Drilling Without Wasted Re-renders](react-context-api-stop-prop-drilling-without-rerenders/) (https://lotusteksolution.com/?p=733)
