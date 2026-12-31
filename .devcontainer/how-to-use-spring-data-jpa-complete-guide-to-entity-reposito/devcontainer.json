@@ -1,0 +1,19 @@
+{
+  "name": "how-to-use-spring-data-jpa-complete-guide-to-entity-reposito",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/how-to-use-spring-data-jpa-complete-guide-to-entity-reposito",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

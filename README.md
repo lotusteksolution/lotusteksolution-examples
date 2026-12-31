@@ -73,3 +73,4 @@ all tutorial codes example
 - [React Context API: Stop Prop Drilling Without Wasted Re-renders](react-context-api-stop-prop-drilling-without-rerenders/) (https://lotusteksolution.com/?p=733)
 - [Spring Bean Scopes: Stop Billing Bob for Ann's Keyboard](how-to-use-bean-scopes-in-spring-framework/) (https://lotusteksolution.com/?p=221)
 - [React Concurrent Features: Fix the useTransition That Still Lags](react-concurrent-features-performance-optimization-usetransi/) (https://lotusteksolution.com/?p=440)
+- [Spring Data JPA @Entity and @Repository: Stop Overwriting Rows](how-to-use-spring-data-jpa-complete-guide-to-entity-reposito/) (https://lotusteksolution.com/?p=552)
