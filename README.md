@@ -65,3 +65,4 @@ all tutorial codes example
 - [Java 21 Sequenced Collections: 5 Traps That Break Your Code](java-21-sequenced-collections-explained-ordered-list-set-and/) (https://lotusteksolution.com/?p=702)
 - [@Service Annotation in Spring Boot: One Field Leaks User Data](using-service-annotation-in-spring-boot-a-detailed-guide/) (https://lotusteksolution.com/?p=227)
 - [Split a Java List into Small Chunks: Avoid the subList() Trap](how-to-chop-a-list-into-small-chunks-in-java/) (https://lotusteksolution.com/?p=93)
+- [Getting Started with Lombok in Java Without 3 Hidden Bugs](getting-started-with-lombok-in-java/) (https://lotusteksolution.com/?p=191)
