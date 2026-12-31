@@ -85,3 +85,4 @@ all tutorial codes example
 - [Spring Boot Event-Driven Microservices: Stop Losing Kafka Events](designing-scalable-event-driven-reactive-microservices-archi/) (https://lotusteksolution.com/?p=448)
 - [Java 8 Type Annotations: Why Your @NonNull Checks Nothing](what-is-type-annotations-in-java-8/) (https://lotusteksolution.com/?p=127)
 - [How the SSL/TLS Handshake Works: Why Yours Passes, Then Fails](how-the-ssl-tls-handshake-works-step-by-step-guide-with-spri/) (https://lotusteksolution.com/?p=537)
+- [Spring Cloud Sleuth Is Gone: Fix Distributed Tracing in Boot 4](distributed-tracing-made-easy-with-spring-cloud-sleuth-a-com/) (https://lotusteksolution.com/?p=337)

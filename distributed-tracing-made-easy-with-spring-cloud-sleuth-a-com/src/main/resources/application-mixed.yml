@@ -1,0 +1,5 @@
+# Use while some services still run Spring Cloud Sleuth
+management:
+  tracing:
+    propagation:
+      produce: W3C, B3
