@@ -68,3 +68,4 @@ all tutorial codes example
 - [Getting Started with Lombok in Java Without 3 Hidden Bugs](getting-started-with-lombok-in-java/) (https://lotusteksolution.com/?p=191)
 - [Amazon SQS with Spring Boot: Stop Slow Jobs Running Twice](amazon-sqs-with-spring-boot-using-spring-cloud-aws/) (https://lotusteksolution.com/?p=231)
 - [Java 21 Pattern Matching for Switch: 3 Crashes javac Misses](java-21-pattern-matching-for-switch-real-world-guide-with-pr/) (https://lotusteksolution.com/?p=697)
+- [Spring Data JPA Pagination and Sorting: Stop Repeating Rows](pagination-and-sorting-with-spring-data-jpa-complete-guide-w/) (https://lotusteksolution.com/?p=302)
