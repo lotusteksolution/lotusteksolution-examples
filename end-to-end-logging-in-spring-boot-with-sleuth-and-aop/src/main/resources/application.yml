@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: user-service
+  task:
+    execution:
+      propagate-context: true   # keep the trace ID inside @Async methods
+
+logging:
+  include-application-name: false
+  pattern:
+    # same [app,traceId,spanId] block that Sleuth printed
+    correlation: "[${spring.application.name:},%X{traceId:-},%X{spanId:-}] "

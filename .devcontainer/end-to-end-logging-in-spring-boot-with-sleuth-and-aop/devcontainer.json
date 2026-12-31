@@ -1,0 +1,19 @@
+{
+  "name": "end-to-end-logging-in-spring-boot-with-sleuth-and-aop",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/end-to-end-logging-in-spring-boot-with-sleuth-and-aop",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
