@@ -83,3 +83,4 @@ all tutorial codes example
 - [AWS SQS FIFO & DLQ with Java: Stop Shipping Unpaid Orders](integrate-aws-sqs-with-java-using-spring-cloud-aws-including/) (https://lotusteksolution.com/?p=237)
 - [Java 11 var in Lambda Parameters: Your @NonNull Checks Nothing](java-11-local-variable-syntax-for-lambda-parameters/) (https://lotusteksolution.com/?p=102)
 - [Spring Boot Event-Driven Microservices: Stop Losing Kafka Events](designing-scalable-event-driven-reactive-microservices-archi/) (https://lotusteksolution.com/?p=448)
+- [Java 8 Type Annotations: Why Your @NonNull Checks Nothing](what-is-type-annotations-in-java-8/) (https://lotusteksolution.com/?p=127)
