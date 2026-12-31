@@ -1,0 +1,9 @@
+app:
+  aws-region: us-east-1
+  parameters:
+    refresh-after: 1m
+  secrets:
+    ttl: 1h
+  db:
+    url: jdbc:postgresql://db.example.com:5432/shop
+    secret-id: myapp/database/credentials

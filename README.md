@@ -74,3 +74,4 @@ all tutorial codes example
 - [Spring Bean Scopes: Stop Billing Bob for Ann's Keyboard](how-to-use-bean-scopes-in-spring-framework/) (https://lotusteksolution.com/?p=221)
 - [React Concurrent Features: Fix the useTransition That Still Lags](react-concurrent-features-performance-optimization-usetransi/) (https://lotusteksolution.com/?p=440)
 - [Spring Data JPA @Entity and @Repository: Stop Overwriting Rows](how-to-use-spring-data-jpa-complete-guide-to-entity-reposito/) (https://lotusteksolution.com/?p=552)
+- [Spring Boot Secrets Manager & Parameter Store: Survive Rotation](how-to-use-aws-ssm-parameter-store-and-aws-secrets-manager-f/) (https://lotusteksolution.com/?p=327)
