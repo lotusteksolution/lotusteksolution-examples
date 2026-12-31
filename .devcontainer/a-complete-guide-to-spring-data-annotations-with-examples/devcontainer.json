@@ -1,0 +1,19 @@
+{
+  "name": "a-complete-guide-to-spring-data-annotations-with-examples",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/a-complete-guide-to-spring-data-annotations-with-examples",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

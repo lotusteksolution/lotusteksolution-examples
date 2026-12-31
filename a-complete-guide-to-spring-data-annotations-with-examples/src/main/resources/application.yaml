@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:bookshop
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate   # the SQL script owns the schema, Hibernate only checks it
