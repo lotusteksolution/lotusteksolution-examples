@@ -64,3 +64,4 @@ all tutorial codes example
 - [Spring Data JPA Annotations: 5 That Silently Do Nothing](a-complete-guide-to-spring-data-annotations-with-examples/) (https://lotusteksolution.com/?p=267)
 - [Java 21 Sequenced Collections: 5 Traps That Break Your Code](java-21-sequenced-collections-explained-ordered-list-set-and/) (https://lotusteksolution.com/?p=702)
 - [@Service Annotation in Spring Boot: One Field Leaks User Data](using-service-annotation-in-spring-boot-a-detailed-guide/) (https://lotusteksolution.com/?p=227)
+- [Split a Java List into Small Chunks: Avoid the subList() Trap](how-to-chop-a-list-into-small-chunks-in-java/) (https://lotusteksolution.com/?p=93)
