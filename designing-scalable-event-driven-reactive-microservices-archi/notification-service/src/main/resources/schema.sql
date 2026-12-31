@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS sent_email (
+    order_id VARCHAR(36) PRIMARY KEY
+);

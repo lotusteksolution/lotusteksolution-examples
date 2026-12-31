@@ -1,0 +1,19 @@
+{
+  "name": "designing-scalable-event-driven-reactive-microservices-archi",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/designing-scalable-event-driven-reactive-microservices-archi",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

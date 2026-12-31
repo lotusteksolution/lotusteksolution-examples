@@ -82,3 +82,4 @@ all tutorial codes example
 - [Spring Boot Logging with Sleuth and AOP: Stop Leaking Passwords](end-to-end-logging-in-spring-boot-with-sleuth-and-aop/) (https://lotusteksolution.com/?p=340)
 - [AWS SQS FIFO & DLQ with Java: Stop Shipping Unpaid Orders](integrate-aws-sqs-with-java-using-spring-cloud-aws-including/) (https://lotusteksolution.com/?p=237)
 - [Java 11 var in Lambda Parameters: Your @NonNull Checks Nothing](java-11-local-variable-syntax-for-lambda-parameters/) (https://lotusteksolution.com/?p=102)
+- [Spring Boot Event-Driven Microservices: Stop Losing Kafka Events](designing-scalable-event-driven-reactive-microservices-archi/) (https://lotusteksolution.com/?p=448)

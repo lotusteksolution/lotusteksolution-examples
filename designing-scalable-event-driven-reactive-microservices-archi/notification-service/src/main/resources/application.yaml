@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: notification-service
+  main:
+    web-application-type: none
+  r2dbc:
+    url: r2dbc:h2:mem:///notifications;DB_CLOSE_DELAY=-1 # use PostgreSQL in production
+  sql:
+    init:
+      mode: always
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: notification-service
+      auto-offset-reset: earliest
+      max-poll-records: 50 # also the most emails one consumer has in flight

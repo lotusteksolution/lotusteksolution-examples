@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: order-service
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      acks: all
+      value-serializer: org.springframework.kafka.support.serializer.JacksonJsonSerializer
+      properties:
+        spring.json.add.type.headers: false # do not leak our class name to other services
+        max.block.ms: 2000                  # default is 60000
+        request.timeout.ms: 2000
+        delivery.timeout.ms: 5000           # default is 120000
