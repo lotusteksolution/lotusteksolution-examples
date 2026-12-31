@@ -1,0 +1,12 @@
+spring:
+  security:
+    user:
+      password: ${OPS_PASSWORD}
+
+management:
+  server:
+    port: 9090
+  endpoint:
+    health:
+      probes:
+        add-additional-paths: true

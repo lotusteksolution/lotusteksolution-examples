@@ -1,0 +1,35 @@
+spring:
+  application:
+    name: order-service
+  security:
+    user:
+      name: ops
+      password: ${OPS_PASSWORD:local-only}
+      roles: OPS
+
+orders:
+  queue:
+    capacity: 3
+  supplier-api-key: ${SUPPLIER_API_KEY:demo-supplier-key-12345}
+
+info:
+  app:
+    description: Takes orders and queues them for packing
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus,loggers,orderqueue
+  endpoint:
+    health:
+      show-details: when-authorized
+      roles: OPS
+      group:
+        readiness:
+          include: readinessState,orderQueue
+  info:
+    env:
+      enabled: true
+    java:
+      enabled: true

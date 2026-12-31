@@ -58,3 +58,4 @@ all tutorial codes example
 - [XPath in Java: Extract XML Elements and Attributes, Not Blanks](extracting-complex-xml-elements-and-attributes-using-xpath-i/) (https://lotusteksolution.com/?p=272)
 - [Spring Boot REST API with PostgreSQL: Stop the Hidden 500s](building-a-rest-api-with-java-spring-boot-and-postgresql/) (https://lotusteksolution.com/?p=258)
 - [AWS Lambda SQS Java: Stop 1 Bad Message Killing 9 Good Ones](event-driven-architecture-with-aws-lambda-amazon-sqs-java/) (https://lotusteksolution.com/?p=234)
+- [Spring Boot Actuator Endpoints: Monitor Without Leaking Secrets](spring-boot-actuator-detailed-guide-with-full-examples/) (https://lotusteksolution.com/?p=261)
