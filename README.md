@@ -76,3 +76,4 @@ all tutorial codes example
 - [Spring Data JPA @Entity and @Repository: Stop Overwriting Rows](how-to-use-spring-data-jpa-complete-guide-to-entity-reposito/) (https://lotusteksolution.com/?p=552)
 - [Spring Boot Secrets Manager & Parameter Store: Survive Rotation](how-to-use-aws-ssm-parameter-store-and-aws-secrets-manager-f/) (https://lotusteksolution.com/?p=327)
 - [Testing Spring Boot with JUnit and Mockito: Stop Fake Passes](comprehensive-guide-to-testing-spring-boot-applications-with/) (https://lotusteksolution.com/?p=288)
+- [React 19 use client vs use server: Stop 3 Silent Data Leaks](react-19-use-client-vs-use-server/) (https://lotusteksolution.com/?p=166)

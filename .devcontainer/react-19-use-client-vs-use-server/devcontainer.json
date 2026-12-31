@@ -1,0 +1,6 @@
+{
+  "name": "react-19-use-client-vs-use-server",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/react-19-use-client-vs-use-server",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
