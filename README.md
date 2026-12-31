@@ -78,3 +78,4 @@ all tutorial codes example
 - [Testing Spring Boot with JUnit and Mockito: Stop Fake Passes](comprehensive-guide-to-testing-spring-boot-applications-with/) (https://lotusteksolution.com/?p=288)
 - [React 19 use client vs use server: Stop 3 Silent Data Leaks](react-19-use-client-vs-use-server/) (https://lotusteksolution.com/?p=166)
 - [Spring Boot Mutual TLS with RestTemplate: Fix bad_certificate](spring-boot-mutual-tls-tutorial-secure-rest-calls-with-restt/) (https://lotusteksolution.com/?p=534)
+- [REST HTTP Methods in Spring Boot: Stop Duplicate POSTs](understanding-rest-protocol-and-http-methods-with-java-sprin/) (https://lotusteksolution.com/?p=224)
