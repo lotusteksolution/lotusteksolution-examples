@@ -69,3 +69,4 @@ all tutorial codes example
 - [Amazon SQS with Spring Boot: Stop Slow Jobs Running Twice](amazon-sqs-with-spring-boot-using-spring-cloud-aws/) (https://lotusteksolution.com/?p=231)
 - [Java 21 Pattern Matching for Switch: 3 Crashes javac Misses](java-21-pattern-matching-for-switch-real-world-guide-with-pr/) (https://lotusteksolution.com/?p=697)
 - [Spring Data JPA Pagination and Sorting: Stop Repeating Rows](pagination-and-sorting-with-spring-data-jpa-complete-guide-w/) (https://lotusteksolution.com/?p=302)
+- [Java 25 Records and Sealed Classes: Stop Leaking Card Numbers](java-25-records-sealed-classes-stop-leaking-card-numbers/) (https://lotusteksolution.com/?p=693)
