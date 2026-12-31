@@ -1,0 +1,19 @@
+{
+  "name": "event-driven-architecture-with-aws-lambda-amazon-sqs-java",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/event-driven-architecture-with-aws-lambda-amazon-sqs-java",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
