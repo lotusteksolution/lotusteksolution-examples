@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS finished_report (
+    report_id   VARCHAR(64) PRIMARY KEY,
+    finished_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL
+);

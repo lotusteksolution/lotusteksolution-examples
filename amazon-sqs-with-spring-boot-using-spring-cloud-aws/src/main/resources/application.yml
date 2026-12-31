@@ -1,0 +1,14 @@
+spring:
+  cloud:
+    aws:
+      region:
+        static: us-east-1
+      sqs:
+        queue-not-found-strategy: fail
+
+app:
+  report-queue: reports
+  heartbeat:
+    visibility-seconds: 30
+    every: 10s
+    max-job-time: 15m
