@@ -1,0 +1,24 @@
+server:
+  port: 8443
+  ssl:
+    bundle: server
+    client-auth: need
+
+spring:
+  ssl:
+    bundle:
+      pem:
+        server:
+          keystore:
+            certificate: "file:certs/server.crt"
+            private-key: "file:certs/server.key"
+          truststore:
+            certificate: "file:certs/ca.crt"
+          options:
+            enabled-protocols: TLSv1.3,TLSv1.2
+        client:
+          keystore:
+            certificate: "file:certs/client.crt"
+            private-key: "file:certs/client.key"
+          truststore:
+            certificate: "file:certs/ca.crt"

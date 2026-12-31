@@ -84,3 +84,4 @@ all tutorial codes example
 - [Java 11 var in Lambda Parameters: Your @NonNull Checks Nothing](java-11-local-variable-syntax-for-lambda-parameters/) (https://lotusteksolution.com/?p=102)
 - [Spring Boot Event-Driven Microservices: Stop Losing Kafka Events](designing-scalable-event-driven-reactive-microservices-archi/) (https://lotusteksolution.com/?p=448)
 - [Java 8 Type Annotations: Why Your @NonNull Checks Nothing](what-is-type-annotations-in-java-8/) (https://lotusteksolution.com/?p=127)
+- [How the SSL/TLS Handshake Works: Why Yours Passes, Then Fails](how-the-ssl-tls-handshake-works-step-by-step-guide-with-spri/) (https://lotusteksolution.com/?p=537)
