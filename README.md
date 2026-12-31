@@ -63,3 +63,4 @@ all tutorial codes example
 - [Spring Boot Validation & Security: Fix 400s That Should Be 403](spring-boot-validation-security-complete-guide/) (https://lotusteksolution.com/?p=604)
 - [Spring Data JPA Annotations: 5 That Silently Do Nothing](a-complete-guide-to-spring-data-annotations-with-examples/) (https://lotusteksolution.com/?p=267)
 - [Java 21 Sequenced Collections: 5 Traps That Break Your Code](java-21-sequenced-collections-explained-ordered-list-set-and/) (https://lotusteksolution.com/?p=702)
+- [@Service Annotation in Spring Boot: One Field Leaks User Data](using-service-annotation-in-spring-boot-a-detailed-guide/) (https://lotusteksolution.com/?p=227)
