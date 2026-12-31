@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: shop
+  modulith:
+    events:
+      resubmission:
+        abandon-after-attempts: 5
+      staleness:
+        published: 5m
+        processing: 5m
+        resubmitted: 5m
