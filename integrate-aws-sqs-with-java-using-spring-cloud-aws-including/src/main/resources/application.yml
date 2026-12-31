@@ -1,0 +1,15 @@
+spring:
+  cloud:
+    aws:
+      region:
+        static: us-east-1
+      sqs:
+        queue-not-found-strategy: fail
+  datasource:
+    url: jdbc:h2:mem:orders;DB_CLOSE_DELAY=-1
+
+app:
+  orders:
+    queue: orders.fifo
+    dead-letter-queue: orders-dlq.fifo
+    visibility-seconds: 30
