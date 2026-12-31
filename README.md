@@ -59,3 +59,4 @@ all tutorial codes example
 - [Spring Boot REST API with PostgreSQL: Stop the Hidden 500s](building-a-rest-api-with-java-spring-boot-and-postgresql/) (https://lotusteksolution.com/?p=258)
 - [AWS Lambda SQS Java: Stop 1 Bad Message Killing 9 Good Ones](event-driven-architecture-with-aws-lambda-amazon-sqs-java/) (https://lotusteksolution.com/?p=234)
 - [Spring Boot Actuator Endpoints: Monitor Without Leaking Secrets](spring-boot-actuator-detailed-guide-with-full-examples/) (https://lotusteksolution.com/?p=261)
+- [Spring Boot @Primary and @Qualifier: Why Yours Gets Ignored](using-primary-and-qualifier-in-spring-boot-with-full-example/) (https://lotusteksolution.com/?p=172)
