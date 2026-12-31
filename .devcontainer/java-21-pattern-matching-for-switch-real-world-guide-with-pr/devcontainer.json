@@ -1,0 +1,19 @@
+{
+  "name": "java-21-pattern-matching-for-switch-real-world-guide-with-pr",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/java-21-pattern-matching-for-switch-real-world-guide-with-pr",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
