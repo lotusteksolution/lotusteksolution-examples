@@ -1,0 +1,5 @@
+{
+  "name": "fastapi-mcp-login-check-does-not-protect-tools",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/fastapi-mcp-login-check-does-not-protect-tools",
+  "image": "mcr.microsoft.com/devcontainers/universal:2"
+}
