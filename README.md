@@ -95,3 +95,4 @@ all tutorial codes example
 - [Multiple useEffect Hooks in React: Stop Wiping Saved Settings](using-multiple-useeffect-hooks-in-a-single-react-component/) (https://lotusteksolution.com/?p=198)
 - [Spring Boot @ControllerAdvice: Stop Showing Your Users JSON](handling-exceptions-in-spring-boot-with-controlleradvice/) (https://lotusteksolution.com/?p=114)
 - [Factory Pattern in Java Spring Boot: Fix the Lookup That 500s](factory-pattern-using-java-and-spring-boot-web-application/) (https://lotusteksolution.com/?p=324)
+- [React useRef and Refs: Why 3 Clicks Still Show 0](understanding-useref-and-refs-in-reactjs-with-full-examples/) (https://lotusteksolution.com/?p=206)
