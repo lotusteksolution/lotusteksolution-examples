@@ -1,0 +1,6 @@
+{
+  "name": "react-server-components-hybrid-rendering",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/react-server-components-hybrid-rendering",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
