@@ -105,3 +105,4 @@ all tutorial codes example
 - [ConcurrentModificationException in Java: 4 Fixes That Hold Up](concurrentmodificationexception-in-java-4-fixes/) (https://lotusteksolution.com/?p=1661)
 - [Java 8 Lambda Expressions: Cut Boilerplate, Skip 4 Bugs](java-8-lambda-expressions-cut-boilerplate-skip-4-bugs/) (https://lotusteksolution.com/?p=51)
 - [Spring Boot Microservice Using Lombok: Fix 4 Build & DI Bugs](spring-boot-microservice-using-lombok/) (https://lotusteksolution.com/?p=210)
+- [Basic Authentication with Spring Boot Security: Stop POST 403s](basic-authentication-spring-boot-security-stop-post-403s/) (https://lotusteksolution.com/?p=294)
