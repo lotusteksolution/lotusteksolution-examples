@@ -111,3 +111,4 @@ all tutorial codes example
 - [Using @Async in Spring Boot: Fix 4 Silent Traps](using-async-in-spring-boot-for-asynchronous-processing/) (https://lotusteksolution.com/?p=185)
 - [Spring Boot Profiles: Fix 3 Config Crashes and Dev Leaks](spring-boot-profiles-fix-config-crashes/) (https://lotusteksolution.com/?p=54)
 - [ReactJS Virtual DOM: How Diffing Works and 3 State Bugs](understand-reactjs-virtual-dom/) (https://lotusteksolution.com/?p=120)
+- [Marshalling and Unmarshalling Java Objects: Fix 4 Hidden Bugs](marshalling-and-unmarshalling-java-objects/) (https://lotusteksolution.com/?p=159)
