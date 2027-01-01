@@ -1,0 +1,13 @@
+.dashboard-panel {
+  transition: opacity 150ms ease;
+}
+
+.dashboard-panel.is-stale {
+  opacity: 0.72;
+}
+
+.chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}

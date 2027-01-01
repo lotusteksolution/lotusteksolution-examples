@@ -114,3 +114,4 @@ all tutorial codes example
 - [Marshalling and Unmarshalling Java Objects: Fix 4 Hidden Bugs](marshalling-and-unmarshalling-java-objects/) (https://lotusteksolution.com/?p=159)
 - [Spring Boot AI Observability: Track Tokens Without Leaks](spring-boot-ai-observability-track-tokens-without-leaks/) (https://lotusteksolution.com/?p=426)
 - [Java 8 Streams: Write Clean Pipelines, Skip 4 Common Bugs](java-8-stream/) (https://lotusteksolution.com/?p=1)
+- [ReactJS Concurrent Rendering: Fix Real-Time Visualization Lag](reactjs-concurrent-rendering-for-real-time-data-visualizatio/) (https://lotusteksolution.com/?p=117)
