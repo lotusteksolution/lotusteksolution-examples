@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  threads:
+    virtual:
+      enabled: true
+
+bff:
+  services:
+    catalog-url: http://localhost:8081
+    inventory-url: http://localhost:8082
+    reviews-url: http://localhost:8083
+    connect-timeout: 300ms
+    read-timeout: 500ms
