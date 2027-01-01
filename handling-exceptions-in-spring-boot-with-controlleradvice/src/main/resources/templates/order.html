@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order details</title>
+    <link rel="stylesheet" th:href="@{/webjars/bootstrap/5.3.8/css/bootstrap.min.css}">
+</head>
+<body class="bg-body-tertiary">
+<nav class="navbar navbar-dark bg-success mb-4">
+    <div class="container"><a class="navbar-brand" th:href="@{/orders}">Order Desk</a></div>
+</nav>
+<main class="container">
+    <div class="alert alert-warning" role="alert" th:if="${error}" th:text="${error}">Error</div>
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <h1 class="h4 card-title" th:text="${order.item()}">Item</h1>
+            <p>Status: <span class="badge text-bg-secondary" th:text="${order.status()}">PAID</span></p>
+            <form method="post" th:action="@{/orders/{id}/cancel(id=${order.id()})}">
+                <button class="btn btn-outline-danger">Cancel order</button>
+            </form>
+        </div>
+    </div>
+</main>
+</body>
+</html>
