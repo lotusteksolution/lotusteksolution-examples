@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: sentiment-ai-service
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:demo-key}
+      chat:
+        options:
+          model: gpt-4o-mini
+    chat:
+      client:
+        observations:
+          log-prompt: false
+          log-completion: false
+      observations:
+        log-prompt: false
+        log-completion: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      show-details: when-authorized
+  metrics:
+    distribution:
+      percentiles-histogram:
+        gen_ai.client.operation: true
+  tracing:
+    sampling:
+      probability: 1.0
+  opentelemetry:
+    otlp:
+      endpoint: ${OTLP_ENDPOINT:http://localhost:4318}
