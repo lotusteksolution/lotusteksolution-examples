@@ -98,3 +98,4 @@ all tutorial codes example
 - [React useRef and Refs: Why 3 Clicks Still Show 0](understanding-useref-and-refs-in-reactjs-with-full-examples/) (https://lotusteksolution.com/?p=206)
 - [Spring JPA CRUD with Native Queries: Stop Returning ID 1](a-complete-guide-for-crud-operations-using-spring-jpa-with-n/) (https://lotusteksolution.com/?p=175)
 - [Spring Boot ZIP Download in React: Fix the Silent 30s Cut-Off](spring-boot-zip-download-react/) (https://lotusteksolution.com/?p=194)
+- [Java 8 Functional Interfaces: Fix 4 Lambda Compile Errors](java-8-functional-interfaces/) (https://lotusteksolution.com/?p=79)
