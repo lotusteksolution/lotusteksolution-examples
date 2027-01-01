@@ -1,0 +1,65 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Single-codebase Java 25 Lambda deployed to dev, staging, and prod with SSM Parameter Store
+
+Parameters:
+  Environment:
+    Type: String
+    Default: dev
+    AllowedValues:
+      - dev
+      - staging
+      - prod
+    Description: Target deployment environment
+  ConfigCacheTtlSeconds:
+    Type: Number
+    Default: 300
+    MinValue: 10
+    MaxValue: 3600
+    Description: In-memory SSM config cache TTL in seconds
+
+Globals:
+  Function:
+    Runtime: java25
+    Architectures:
+      - arm64
+    MemorySize: 512
+    Timeout: 15
+
+Resources:
+  OrderStatusApi:
+    Type: AWS::Serverless::Api
+    Properties:
+      StageName: !Ref Environment
+
+  OrderStatusFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: !Sub "order-status-${Environment}"
+      CodeUri: .
+      Handler: com.lotustek.lambda.OrderStatusHandler::handleRequest
+      Environment:
+        Variables:
+          APP_ENV: !Ref Environment
+          PARAM_PREFIX: !Sub "/orders/${Environment}/"
+          CACHE_TTL_SECONDS: !Ref ConfigCacheTtlSeconds
+      Policies:
+        # Use SSMParameterWithSlashPrefixReadPolicy because PARAM_PREFIX starts with "/".
+        # If your SecureString uses a customer-managed KMS key, also add KMSDecryptPolicy.
+        - SSMParameterWithSlashPrefixReadPolicy:
+            ParameterName: !Sub "/orders/${Environment}/*"
+      Events:
+        GetStatus:
+          Type: Api
+          Properties:
+            RestApiId: !Ref OrderStatusApi
+            Path: /status
+            Method: get
+
+Outputs:
+  ApiUrl:
+    Description: API Gateway endpoint URL for the target environment
+    Value: !Sub "https://${OrderStatusApi}.execute-api.${AWS::Region}.amazonaws.com/${Environment}/status"
+  FunctionArn:
+    Description: Deployed Lambda function ARN
+    Value: !GetAtt OrderStatusFunction.Arn

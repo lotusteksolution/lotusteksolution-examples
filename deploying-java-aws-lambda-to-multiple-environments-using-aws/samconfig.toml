@@ -1,0 +1,35 @@
+version = 0.1
+
+[default.build.parameters]
+cached = true
+parallel = true
+
+[dev.deploy.parameters]
+stack_name = "order-status-dev"
+region = "us-east-1"
+resolve_s3 = true
+s3_prefix = "order-status-dev"
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = false
+fail_on_empty_changeset = false
+parameter_overrides = "Environment=dev ConfigCacheTtlSeconds=60"
+
+[staging.deploy.parameters]
+stack_name = "order-status-staging"
+region = "us-east-1"
+resolve_s3 = true
+s3_prefix = "order-status-staging"
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+fail_on_empty_changeset = false
+parameter_overrides = "Environment=staging ConfigCacheTtlSeconds=300"
+
+[prod.deploy.parameters]
+stack_name = "order-status-prod"
+region = "us-east-1"
+resolve_s3 = true
+s3_prefix = "order-status-prod"
+capabilities = "CAPABILITY_IAM"
+confirm_changeset = true
+fail_on_empty_changeset = false
+parameter_overrides = "Environment=prod ConfigCacheTtlSeconds=300"

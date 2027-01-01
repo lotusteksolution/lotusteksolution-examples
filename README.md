@@ -107,3 +107,4 @@ all tutorial codes example
 - [Spring Boot Microservice Using Lombok: Fix 4 Build & DI Bugs](spring-boot-microservice-using-lombok/) (https://lotusteksolution.com/?p=210)
 - [Basic Authentication with Spring Boot Security: Stop POST 403s](basic-authentication-spring-boot-security-stop-post-403s/) (https://lotusteksolution.com/?p=294)
 - [Project Loom Virtual Threads in Java: 4 Traps That Kill Scale](project-loom-virtual-threads-java-4-traps/) (https://lotusteksolution.com/?p=416)
+- [Java AWS Lambda with SAM & Parameter Store: 1 JAR, Dev to Prod](deploying-java-aws-lambda-to-multiple-environments-using-aws/) (https://lotusteksolution.com/?p=250)
