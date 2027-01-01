@@ -1,0 +1,19 @@
+{
+  "name": "concurrentmodificationexception-in-java-4-fixes",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/concurrentmodificationexception-in-java-4-fixes",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

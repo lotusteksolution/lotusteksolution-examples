@@ -102,3 +102,4 @@ all tutorial codes example
 - [Fetch API Data with useEffect: Stop Showing the Wrong Results](fetching-data-from-an-api-using-useeffect/) (https://lotusteksolution.com/?p=107)
 - [React Server Components: 1 Import Adds 23 KB to Your Bundle](react-server-components-hybrid-rendering/) (https://lotusteksolution.com/?p=435)
 - [FastAPI MCP: Your Login Check Doesn't Protect Your Tools](fastapi-mcp-login-check-does-not-protect-tools/) (https://lotusteksolution.com/?p=1654)
+- [ConcurrentModificationException in Java: 4 Fixes That Hold Up](concurrentmodificationexception-in-java-4-fixes/) (https://lotusteksolution.com/?p=1661)
