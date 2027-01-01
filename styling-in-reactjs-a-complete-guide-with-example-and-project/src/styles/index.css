@@ -1,0 +1,5 @@
+/* Lowest priority first: a page always beats a component. */
+@layer base, components, pages;
+
+@import './variables.css' layer(base);
+@import './global.css' layer(base);

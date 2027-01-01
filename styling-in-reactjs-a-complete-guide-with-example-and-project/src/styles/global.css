@@ -1,0 +1,19 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-page);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background-color: transparent;
+  border: 0;
+}

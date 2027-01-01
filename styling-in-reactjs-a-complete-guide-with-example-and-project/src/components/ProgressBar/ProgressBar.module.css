@@ -1,0 +1,15 @@
+@layer components {
+  .track {
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: var(--color-border);
+  }
+
+  .fill {
+    width: var(--progress);
+    height: 100%;
+    background-color: var(--color-primary);
+    transition: width 0.3s ease;
+  }
+}

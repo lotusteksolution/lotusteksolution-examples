@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light dark;
+  --color-page: #f4f6f8;
+  --color-surface: #ffffff;
+  --color-text: #1f2933;
+  --color-border: #d5dbe1;
+  --color-primary: #0b63c5;
+  --color-primary-hover: #084c98;
+  --color-accent: #b45309;
+  --color-accent-hover: #8a3f06;
+  --radius: 8px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #12181f;
+    --color-surface: #1d2630;
+    --color-text: #e6ebf0;
+    --color-border: #3a4350;
+  }
+}

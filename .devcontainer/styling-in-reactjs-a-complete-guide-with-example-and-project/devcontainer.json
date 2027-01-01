@@ -1,0 +1,6 @@
+{
+  "name": "styling-in-reactjs-a-complete-guide-with-example-and-project",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/styling-in-reactjs-a-complete-guide-with-example-and-project",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}
