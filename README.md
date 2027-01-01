@@ -109,3 +109,4 @@ all tutorial codes example
 - [Java AWS Lambda with SAM & Parameter Store: 1 JAR, Dev to Prod](deploying-java-aws-lambda-to-multiple-environments-using-aws/) (https://lotusteksolution.com/?p=250)
 - [Project Loom Virtual Threads in Java: Fix 4 Scaling Mistakes](project-loom-virtual-threads-java-scaling-mistakes/) (https://lotusteksolution.com/?p=416)
 - [Using @Async in Spring Boot: Fix 4 Silent Traps](using-async-in-spring-boot-for-asynchronous-processing/) (https://lotusteksolution.com/?p=185)
+- [Spring Boot Profiles: Fix 3 Config Crashes and Dev Leaks](spring-boot-profiles-fix-config-crashes/) (https://lotusteksolution.com/?p=54)

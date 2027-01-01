@@ -1,0 +1,3 @@
+app:
+  environment: prod
+  storage-bucket: s3://reports-prod-us-east

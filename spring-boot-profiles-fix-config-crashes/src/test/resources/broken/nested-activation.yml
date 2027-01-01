@@ -1,0 +1,11 @@
+app:
+  environment: base
+---
+spring:
+  config:
+    activate:
+      on-profile: prod
+  profiles:
+    include: extra
+app:
+  environment: prod

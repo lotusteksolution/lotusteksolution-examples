@@ -1,0 +1,2 @@
+app:
+  storage-bucket: s3://reports-prod-eu-central

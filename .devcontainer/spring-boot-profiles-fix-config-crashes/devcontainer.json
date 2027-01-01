@@ -1,0 +1,19 @@
+{
+  "name": "spring-boot-profiles-fix-config-crashes",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/spring-boot-profiles-fix-config-crashes",
+  "image": "mcr.microsoft.com/devcontainers/java:25",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}

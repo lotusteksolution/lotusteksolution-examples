@@ -1,0 +1,5 @@
+app:
+  environment: staging
+  database-url: jdbc:postgresql://staging-db.internal:5432/orders_staging
+  pool-size: 12
+  storage-bucket: s3://reports-staging

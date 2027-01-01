@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: spring-boot-profiles-demo
+  profiles:
+    default: dev
+    group:
+      prod:
+        - prod-db
+        - prod-storage
+
+app:
+  environment: base
+  database-url: jdbc:h2:mem:base
+  pool-size: 5
+  storage-bucket: ./tmp-reports
+  verbose-logging: false
+
+---
+spring:
+  config:
+    activate:
+      on-profile: dev
+
+app:
+  environment: dev
+  database-url: jdbc:h2:mem:devdb
+  verbose-logging: true
+
+---
+spring:
+  config:
+    activate:
+      on-profile: "dev & debug-sql"
+
+app:
+  pool-size: 2

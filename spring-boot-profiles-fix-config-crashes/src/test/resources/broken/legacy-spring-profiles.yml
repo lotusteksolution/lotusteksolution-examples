@@ -1,0 +1,7 @@
+app:
+  environment: base
+---
+spring:
+  profiles: dev
+app:
+  environment: dev
