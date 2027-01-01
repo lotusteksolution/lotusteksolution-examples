@@ -94,3 +94,4 @@ all tutorial codes example
 - [Spring Boot Dependency Injection: Fix the Circular Bean Error](spring-boot-dependency-injection-a-comprehensive-guide/) (https://lotusteksolution.com/?p=70)
 - [Multiple useEffect Hooks in React: Stop Wiping Saved Settings](using-multiple-useeffect-hooks-in-a-single-react-component/) (https://lotusteksolution.com/?p=198)
 - [Spring Boot @ControllerAdvice: Stop Showing Your Users JSON](handling-exceptions-in-spring-boot-with-controlleradvice/) (https://lotusteksolution.com/?p=114)
+- [Factory Pattern in Java Spring Boot: Fix the Lookup That 500s](factory-pattern-using-java-and-spring-boot-web-application/) (https://lotusteksolution.com/?p=324)
