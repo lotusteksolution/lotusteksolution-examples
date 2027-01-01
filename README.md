@@ -87,3 +87,4 @@ all tutorial codes example
 - [How the SSL/TLS Handshake Works: Why Yours Passes, Then Fails](how-the-ssl-tls-handshake-works-step-by-step-guide-with-spri/) (https://lotusteksolution.com/?p=537)
 - [Spring Cloud Sleuth Is Gone: Fix Distributed Tracing in Boot 4](distributed-tracing-made-easy-with-spring-cloud-sleuth-a-com/) (https://lotusteksolution.com/?p=337)
 - [Spring Modulith: Split Your Monolith, Skip the Microservices](spring-modulith-split-monolith-without-microservices/) (https://lotusteksolution.com/?p=1531)
+- [Spring Data JPA CRUD Example: The SQL Your Code Really Runs](spring-data-jpa-example-with-crud/) (https://lotusteksolution.com/?p=111)
