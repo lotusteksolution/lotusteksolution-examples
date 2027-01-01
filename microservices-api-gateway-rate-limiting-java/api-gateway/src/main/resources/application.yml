@@ -1,0 +1,42 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: user-service
+              uri: ${USER_SERVICE_URI:http://localhost:8081}
+              predicates:
+                - Path=/users/**
+              filters:
+                - name: RequestRateLimiter
+                  args:
+                    key-resolver: "#{@clientKeyResolver}"
+                    bucket4j-rate-limiter.capacity: 5
+                    bucket4j-rate-limiter.refillTokens: 2
+                    bucket4j-rate-limiter.refillPeriod: 1s
+                    bucket4j-rate-limiter.requestedTokens: 1
+            - id: order-service
+              uri: ${ORDER_SERVICE_URI:http://localhost:8082}
+              predicates:
+                - Path=/orders/**
+              filters:
+                - name: RequestRateLimiter
+                  args:
+                    key-resolver: "#{@strictApiKeyResolver}"
+                    deny-empty-key: true
+                    bucket4j-rate-limiter.capacity: 3
+                    bucket4j-rate-limiter.refillTokens: 1
+                    bucket4j-rate-limiter.refillPeriod: 1s
+                    bucket4j-rate-limiter.requestedTokens: 1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics

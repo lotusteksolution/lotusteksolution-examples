@@ -117,3 +117,4 @@ all tutorial codes example
 - [ReactJS Concurrent Rendering: Fix Real-Time Visualization Lag](reactjs-concurrent-rendering-for-real-time-data-visualizatio/) (https://lotusteksolution.com/?p=117)
 - [Java 21 Structured Concurrency & Pattern Matching: Stop Leaks](java-21-lts-structured-concurrency-and-pattern-matching/) (https://lotusteksolution.com/?p=421)
 - [Scalable Web UI with Microservices: Survive a Service Outage](designing-a-scalable-web-ui-with-microservices-architecture/) (https://lotusteksolution.com/?p=136)
+- [Microservices API Gateway & Rate Limiting in Java: Fix 4 Bugs](microservices-api-gateway-rate-limiting-java/) (https://lotusteksolution.com/?p=154)
