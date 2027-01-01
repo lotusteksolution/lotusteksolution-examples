@@ -1,0 +1,19 @@
+{
+  "name": "java-multiple-threading-using-completablefuture-and-allof-me",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/java-multiple-threading-using-completablefuture-and-allof-me",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
