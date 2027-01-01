@@ -124,3 +124,4 @@ all tutorial codes example
 - [7 Most Used ReactJS Hooks: Fix 5 Bugs That Fail Silently](most-used-reactjs-hooks-fix-silent-bugs/) (https://lotusteksolution.com/?p=139)
 - [Factory Pattern in Java: Let javac Catch the Case You Forgot](factory-pattern-in-java-simplified/) (https://lotusteksolution.com/?p=321)
 - [Java CompletableFuture allOf: Run 20 Calls in 0.2s, Not 4s](java-multiple-threading-using-completablefuture-and-allof-me/) (https://lotusteksolution.com/?p=182)
+- [Ticket Booking System Design: Never Sell the Same Seat Twice](ticket-booking-system-design-never-sell-the-same-seat-twice/) (https://lotusteksolution.com/?p=1843)
