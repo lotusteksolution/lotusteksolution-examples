@@ -89,3 +89,4 @@ all tutorial codes example
 - [Spring Modulith: Split Your Monolith, Skip the Microservices](spring-modulith-split-monolith-without-microservices/) (https://lotusteksolution.com/?p=1531)
 - [Spring Data JPA CRUD Example: The SQL Your Code Really Runs](spring-data-jpa-example-with-crud/) (https://lotusteksolution.com/?p=111)
 - [Spring Cloud AWS Parameter Store & Secrets Manager: Fix Nulls](spring-cloud-aws-and-aws-ssm-parameter-store-and-aws-secrets/) (https://lotusteksolution.com/?p=330)
+- [Java 8 Collectors Examples: Stop groupingBy Dropping Customers](java-8s-collectors-class-with-practical-examples/) (https://lotusteksolution.com/?p=124)
