@@ -119,3 +119,4 @@ all tutorial codes example
 - [Scalable Web UI with Microservices: Survive a Service Outage](designing-a-scalable-web-ui-with-microservices-architecture/) (https://lotusteksolution.com/?p=136)
 - [Microservices API Gateway & Rate Limiting in Java: Fix 4 Bugs](microservices-api-gateway-rate-limiting-java/) (https://lotusteksolution.com/?p=154)
 - [Event-Driven Architecture in Java Spring Boot: Stop Ghost Orders](designing-an-event-driven-architecture-in-java-with-spring-b/) (https://lotusteksolution.com/?p=215)
+- [Java Microservice Authentication with a React UI: Hide the JWT](java-microservice-authentication-react-ui-hide-jwt/) (https://lotusteksolution.com/?p=142)
