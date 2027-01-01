@@ -108,3 +108,4 @@ all tutorial codes example
 - [Basic Authentication with Spring Boot Security: Stop POST 403s](basic-authentication-spring-boot-security-stop-post-403s/) (https://lotusteksolution.com/?p=294)
 - [Project Loom Virtual Threads in Java: 4 Traps That Kill Scale](project-loom-virtual-threads-java-4-traps/) (https://lotusteksolution.com/?p=416)
 - [Java AWS Lambda with SAM & Parameter Store: 1 JAR, Dev to Prod](deploying-java-aws-lambda-to-multiple-environments-using-aws/) (https://lotusteksolution.com/?p=250)
+- [Project Loom Virtual Threads in Java: Fix 4 Scaling Mistakes](project-loom-virtual-threads-java-scaling-mistakes/) (https://lotusteksolution.com/?p=416)
