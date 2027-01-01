@@ -122,3 +122,4 @@ all tutorial codes example
 - [Java Microservice Authentication with a React UI: Hide the JWT](java-microservice-authentication-react-ui-hide-jwt/) (https://lotusteksolution.com/?p=142)
 - [Java Optional: Stop orElse() From Saving Duplicate Users](understanding-and-using-optional-in-java/) (https://lotusteksolution.com/?p=188)
 - [7 Most Used ReactJS Hooks: Fix 5 Bugs That Fail Silently](most-used-reactjs-hooks-fix-silent-bugs/) (https://lotusteksolution.com/?p=139)
+- [Factory Pattern in Java: Let javac Catch the Case You Forgot](factory-pattern-in-java-simplified/) (https://lotusteksolution.com/?p=321)
