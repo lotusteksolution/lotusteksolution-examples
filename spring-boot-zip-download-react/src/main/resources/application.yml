@@ -1,0 +1,9 @@
+reports:
+  folder: reports
+
+spring:
+  mvc:
+    problemdetails:
+      enabled: true         # errors as JSON with a "detail" field
+    async:
+      request-timeout: -1   # no limit; Tomcat's default cuts downloads at 30 seconds

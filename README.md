@@ -97,3 +97,4 @@ all tutorial codes example
 - [Factory Pattern in Java Spring Boot: Fix the Lookup That 500s](factory-pattern-using-java-and-spring-boot-web-application/) (https://lotusteksolution.com/?p=324)
 - [React useRef and Refs: Why 3 Clicks Still Show 0](understanding-useref-and-refs-in-reactjs-with-full-examples/) (https://lotusteksolution.com/?p=206)
 - [Spring JPA CRUD with Native Queries: Stop Returning ID 1](a-complete-guide-for-crud-operations-using-spring-jpa-with-n/) (https://lotusteksolution.com/?p=175)
+- [Spring Boot ZIP Download in React: Fix the Silent 30s Cut-Off](spring-boot-zip-download-react/) (https://lotusteksolution.com/?p=194)
