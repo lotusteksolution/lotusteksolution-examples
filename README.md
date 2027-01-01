@@ -118,3 +118,4 @@ all tutorial codes example
 - [Java 21 Structured Concurrency & Pattern Matching: Stop Leaks](java-21-lts-structured-concurrency-and-pattern-matching/) (https://lotusteksolution.com/?p=421)
 - [Scalable Web UI with Microservices: Survive a Service Outage](designing-a-scalable-web-ui-with-microservices-architecture/) (https://lotusteksolution.com/?p=136)
 - [Microservices API Gateway & Rate Limiting in Java: Fix 4 Bugs](microservices-api-gateway-rate-limiting-java/) (https://lotusteksolution.com/?p=154)
+- [Event-Driven Architecture in Java Spring Boot: Stop Ghost Orders](designing-an-event-driven-architecture-in-java-with-spring-b/) (https://lotusteksolution.com/?p=215)
