@@ -125,3 +125,4 @@ all tutorial codes example
 - [Factory Pattern in Java: Let javac Catch the Case You Forgot](factory-pattern-in-java-simplified/) (https://lotusteksolution.com/?p=321)
 - [Java CompletableFuture allOf: Run 20 Calls in 0.2s, Not 4s](java-multiple-threading-using-completablefuture-and-allof-me/) (https://lotusteksolution.com/?p=182)
 - [Ticket Booking System Design: Never Sell the Same Seat Twice](ticket-booking-system-design-never-sell-the-same-seat-twice/) (https://lotusteksolution.com/?p=1843)
+- [React Router 404 on Refresh: Fix Your Vite App in Production](react-router-404-on-refresh-fix-your-vite-app-in-production/) (https://lotusteksolution.com/?p=1851)
