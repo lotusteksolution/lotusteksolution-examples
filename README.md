@@ -88,3 +88,4 @@ all tutorial codes example
 - [Spring Cloud Sleuth Is Gone: Fix Distributed Tracing in Boot 4](distributed-tracing-made-easy-with-spring-cloud-sleuth-a-com/) (https://lotusteksolution.com/?p=337)
 - [Spring Modulith: Split Your Monolith, Skip the Microservices](spring-modulith-split-monolith-without-microservices/) (https://lotusteksolution.com/?p=1531)
 - [Spring Data JPA CRUD Example: The SQL Your Code Really Runs](spring-data-jpa-example-with-crud/) (https://lotusteksolution.com/?p=111)
+- [Spring Cloud AWS Parameter Store & Secrets Manager: Fix Nulls](spring-cloud-aws-and-aws-ssm-parameter-store-and-aws-secrets/) (https://lotusteksolution.com/?p=330)

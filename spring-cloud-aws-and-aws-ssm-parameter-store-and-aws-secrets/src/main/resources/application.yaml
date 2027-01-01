@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: myapp
+  config:
+    import:
+      - "aws-parameterstore:/myapp/?prefix=myapp."
+      - "aws-secretsmanager:myapp/database/credentials?prefix=spring.datasource."
+  cloud:
+    aws:
+      region:
+        static: us-east-1
+  datasource:
+    url: jdbc:postgresql://db.example.com:5432/shop

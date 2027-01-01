@@ -1,0 +1,19 @@
+{
+  "name": "spring-cloud-aws-and-aws-ssm-parameter-store-and-aws-secrets",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/spring-cloud-aws-and-aws-ssm-parameter-store-and-aws-secrets",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
