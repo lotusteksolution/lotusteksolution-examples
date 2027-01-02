@@ -1,0 +1,19 @@
+:root {
+  --brand-teal: #0f7c86;
+}
+
+.brand-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ffc83d;
+}
+
+.issue-row:hover {
+  background-color: rgba(15, 124, 134, 0.04);
+}
+
+.metric-card {
+  border-left: 4px solid var(--brand-teal);
+}

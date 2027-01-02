@@ -1,0 +1,6 @@
+{
+  "name": "build-a-full-stack-issue-tracker-with-next-js-16-rea-lesson-2",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/build-a-full-stack-issue-tracker-with-next-js-16-rea-lesson-2",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "postCreateCommand": "npm install"
+}

@@ -128,3 +128,4 @@ all tutorial codes example
 - [React Router 404 on Refresh: Fix Your Vite App in Production](react-router-404-on-refresh-fix-your-vite-app-in-production/) (https://lotusteksolution.com/?p=1851)
 - [Spring Boot 4.0 to 4.2: Upgrade Without Breaking Prod](spring-boot-4-0-to-4-2-upgrade-without-breaking-prod/) (https://lotusteksolution.com/?p=1858)
 - [Spring AI MCP Server: Go Stateless and Drop Session IDs](spring-ai-mcp-server-go-stateless-drop-session-ids/) (https://lotusteksolution.com/?p=1865)
+- [Build a Full-Stack Issue Tracker with Next.js 16, React 19, and TypeScript (course)](build-a-full-stack-issue-tracker-with-next-js-16-rea/) (https://lotusteksolution.com/?post_type=lp_course&p=1869)
