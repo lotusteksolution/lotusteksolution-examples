@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: stateless-mcp-server
+  ai:
+    mcp:
+      server:
+        name: order-mcp-server
+        version: 1.0.0
+        protocol: MODERN
+        modern:
+          mcp-endpoint: /mcp
+          discover-ttl: 60s
+          discover-cache-scope: PUBLIC
+          list-ttl: 60s
+          list-cache-scope: PUBLIC
+          request-state-secret: ${MCP_REQUEST_STATE_SECRET:demo-shared-secret-key-at-least-32-bytes-long}
+
+app:
+  instance-id: ${INSTANCE_ID:instance-local}
