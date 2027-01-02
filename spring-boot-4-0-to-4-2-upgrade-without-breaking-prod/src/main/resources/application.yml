@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: boot42-upgrade-demo
+  rabbitmq:
+    host: localhost
+    port: 5672
+    listener:
+      simple:
+        auto-startup: false
+
+server:
+  request:
+    header:
+      forwarded:
+        strategy: framework
+        use-prefix: true
+  tomcat:
+    servlet:
+      use-relative-redirects: false
+
+logging:
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 7
+
+management:
+  health:
+    rabbit:
+      enabled: false
+  metrics:
+    observations:
+      include-active-long-task-timer: false

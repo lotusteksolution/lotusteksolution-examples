@@ -1,0 +1,19 @@
+{
+  "name": "spring-boot-4-0-to-4-2-upgrade-without-breaking-prod",
+  "workspaceFolder": "/workspaces/lotusteksolution-examples/spring-boot-4-0-to-4-2-upgrade-without-breaking-prod",
+  "image": "mcr.microsoft.com/devcontainers/java:21",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "none",
+      "installMaven": "true",
+      "installGradle": "false"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ]
+    }
+  }
+}
